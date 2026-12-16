@@ -12,7 +12,7 @@
   "dependencies": {
     "@tanstack/react-router": "^1.47.1",
     "@uidotdev/usehooks": "^2.4.1",
-    "@vitejs/plugin-basic-ssl": "^1.1.0",
+    "@vitejs/plugin-basic-ssl": "^1.2.0",
     "alova": "^3.0.6",
     "antd": "^5.20.1",
     "arquero": "^6.0.1",
@@ -28,7 +28,7 @@
     "@tanstack/router-plugin": "^1.47.0",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
-    "@vitejs/plugin-react-swc": "^3.5.0",
+    "@vitejs/plugin-react-swc": "^3.11.0",
     "eslint": "^9.8.0",
     "eslint-plugin-react": "^7.35.0",
     "eslint-plugin-react-hooks": "^5.1.0-rc.0",
